@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <hr>
+<h1 style="color: aqua;" ><a href="{% url 'home' %}">home</a></h1>
+<hr>
+
+    <ul>
+    <li>Student full_name: {{student.full_name}}</li>
+    <li>Student birth_year: {{student.birth_year}}</li>
+    <li>Student phone_number: {{student.phone_number}}</li>
+    <li>Student course: {{student.course.name}}</li>
+</ul>
+</body>
+</html>
